@@ -1,42 +1,68 @@
-#root {
-  max-width: 1280px;
+/* General styles for the application body */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #343a40;
+  margin: 0;
+  padding: 2rem;
+}
+
+/* Main container for the app */
+.app-container {
+  max-width: 800px;
   margin: 0 auto;
   padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* App title styles */
+.app-title {
   text-align: center;
+  color: #212529;
+  margin-bottom: 2rem;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+/* Search input field styles */
+.search-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Style for the results table */
+.books-table {
+  width: 100%;
+  border-collapse: collapse; /* Merges cell borders */
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+/* Table header styles */
+.books-table th {
+  background-color: #e9ecef;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 2px solid #dee2e6;
 }
 
-.card {
-  padding: 2em;
+/* Table data cell styles */
+.books-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #dee2e6;
 }
 
-.read-the-docs {
-  color: #888;
+/* Hover effect for table rows for better user experience */
+.books-table tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+/* Message for when no results are found */
+.no-results-message {
+  text-align: center;
+  font-style: italic;
+  color: #6c757d;
 }
